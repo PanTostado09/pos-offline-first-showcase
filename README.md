@@ -8,9 +8,9 @@ Sistema integral de Punto de Venta (POS), administración en la nube y control b
 
 ## Capturas del Sistema
 
-| Punto de Venta (Tablet) | Panel Administrativo (PWA) | Control de Nómina |
+| Punto de Venta (Tablet) | Panel Administrativo (PWA) | Catálogo e Inventario |
 | :---: | :---: | :---: |
-| ![POS](./assets/pos-screen.png) | ![Admin](./assets/admin-screen.png) | ![Nomina](./assets/catalog-screen.png) |
+| ![POS](./assets/pos-screen.png) | ![Admin](./assets/admin-screen.png) | ![Catalogo](./assets/catalog-screen.png) |
 
 ---
 
